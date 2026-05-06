@@ -9,20 +9,100 @@
         packages = ["numpy", "matplotlib"]
     </py-config>
     <title>Attendance Tracker</title>
+    <style>
+         body {
+            background: #145C9E;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 18px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #b3c6e055;
+        }
+        .title {
+            color: #1976d2;
+            margin-bottom: 0.5em;
+        }
+        .subtitle {
+            color: #555;
+            margin-bottom: 1em;
+        }
+        .form-area input {
+            width: 100%;
+            margin-bottom: 8px;
+            padding: 8px;
+            border: 1px solid #b3c6e0;
+            border-radius: 4px;
+        }
+        .button-row {
+            display: flex;
+            gap: 8px;
+        }
+        .button-row button {
+            flex: 1;
+            padding: 8px 0;
+            background: #1976d2;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .button-row button:last-child {
+            background: #18804b;
+        }
+        #output {
+            background: #e3f2fd;
+            border-radius: 5px;
+            padding: 10px;
+            color: #222;
+            min-height: 32px;
+            margin-top: 8px;
+        }
+
+        ul {
+    list-style-type: none;
+    background-color: #758173;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    color: #FFFFEA;
+    font-size: 36px;
+    text-align: center;
+    width: 100%;
+}
+
+    ul, li {
+    float: left; 
+}
+     a {
+    color: inherit;
+}
+    </style>
 </head>
 <body>
+    <ul>
+        <li>Grade 10-Emerald: The Website</li>
+        <li><a href="#" target="_blank">Photodump!!!</a></li>
+        <li><a href="https://gur7.github.io/GH_ICT10_Q4Seatwork2_Sidhu_Gurnoor/" target="_blank">Get to Know Us!!!</a></li>
+    </ul>
     <h1>Attendance Tracker</h1>
+    <div class="container">
     <select id="day">
         <option value="Monday">Monday</option>
         <option value="Tuesday">Tuesday</option>
         <option value="Wednesday">Wednesday</option>
         <option value="Thursday">Thursday</option>
         <option value="Friday">Friday</option>
-    </select>
+    </select> 
     <p>Absentees:</p><input type="number" id="absentees">
     <button type="button" id="submit" py-click="update_graph">Submit</button>
 
-    <div id="output"></div>
+    <div id="output"></div> </div>
 
 <py-script src="main.py"></py-script>        
 </body>
